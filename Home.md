@@ -1,6 +1,10 @@
 ## **Situation overview:**
 
-Bloqboard, a non-custodial Digital Asset Lending Platform powered by decentralized finance protocols Dharma and Compound, provides the ability to borrow and lend certain ERC-20 tokens. Bloqboard enables two type of loans: 1) peer-to-peer loans via Dharma protocol and 2) loans from liquidity pools on Compound protocol. The web application fulfills the needs of the average cryptocurrency trader or investor but is harder to run algorithmic trading strategies. This is where **Bloqboard Wallet** comes in. We provide the first opportunity to engage in on-chain lending over an API in a non-custodial manner.
+Bloqboard, a non-custodial Digital Asset Lending Platform powered by decentralized finance protocols Dharma and Compound, provides the ability to borrow and lend certain ERC-20 tokens. Bloqboard enables two types of loans: 1) peer-to-peer loans via Dharma protocol and 2) borrow and lend on liquidity pools via Compound protocol. The web application fulfills the needs of the average cryptocurrency trader or investor but is harder to run algorithmic trading strategies. This is where **Bloqboard Wallet** comes in. We provide the first opportunity to engage in on-chain lending over an API in a non-custodial manner.
+
+Solution works with Ethereum Mainnet and Kovan networks.
+
+This solution is provided without any warranties and it may contain bugs. Users of this software are responsible for any losses that can occur during use.
 
 ## **Solution:**
 
